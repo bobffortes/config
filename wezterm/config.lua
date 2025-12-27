@@ -15,34 +15,22 @@ config = {
   use_fancy_tab_bar = true,
   tab_bar_at_bottom = true,
   font_size = 12.5,
-  font = wezterm.font("JetBrains Mono", { weight = "Bold" }),
+  font = wezterm.font("MesloLGS Nerd Font Mono", { weight = "Bold" }),
   enable_tab_bar = true,
   window_padding = {
-    left = 3,
-    right = 3,
-    top = 0,
-    bottom = 0,
+    left = 9,
+    right = 9,
+    top = 36,
+    bottom = 9,
   },
   background = {
-    {
-      source = {
-        File = "/Users/hendrik/code/dotfiles/img/bg-monterey.png",
-      },
-      hsb = {
-        hue = 1.0,
-        saturation = 1.02,
-        brightness = 0.25,
-      },
-      width = "100%",
-      height = "100%",
-    },
-    {
+     {
       source = {
         Color = "#282c35",
       },
       width = "100%",
       height = "100%",
-      opacity = 0.85,
+      opacity = 0.8,
     },
   },
   -- from: https://akos.ma/blog/adopting-wezterm/
@@ -88,7 +76,7 @@ config = {
     },
   },
   leader = { 
-    key = "q", 
+    key = "a", 
     mods = "ALT", 
     timeout_milliseconds = 2000 
   },
